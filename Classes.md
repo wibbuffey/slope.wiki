@@ -1,5 +1,3 @@
-## Classes
-
 <dl>
 <dt><a href="#Client">Client</a></dt>
 <dd><p>Used as a parameter for function calls.</p>
