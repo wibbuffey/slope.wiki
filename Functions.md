@@ -1,5 +1,3 @@
-## Functions
-
 <dl>
 <dt><a href="#getMIMEType">getMIMEType(filename)</a> ⇒ <code>String</code></dt>
 <dd><p>Attempts to guess the MIME Content-Type of a file based on its extension.</p>
