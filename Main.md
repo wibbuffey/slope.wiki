@@ -1,6 +1,3 @@
-<h1 align="center">slope.js</h1>
-<p align="center">The webserver framework you never knew you needed!</p>
-
 ## Introduction
 
 slope is an object-oriented zero-dependency class-driven webserver library written in Node.js. It allows the user high-level access to numerous functions that allow the user to render HTML documents, send files, return JSON data, and much more.
